@@ -11,6 +11,22 @@ export type NewsDataItem = {
 }
 export const NewsData: NewsDataItem[] = [
 	{
+		title: 'The 6th NII-KISTI International Joined Workshop for Cyber Securityに参加してきました',
+		date: new Date('2026-11-18T17:00:00'),
+		content: (<>
+			大韓民国の済州島で開催された，the 6th NII-KISTI International Joined Workshop for Cyber Securityに参加してきました．
+			たくさんの研究者の方々と交流できて非常に有意義な時間を過ごすことができました．
+		</>),
+		element: (
+			<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7531956862003367936?collapsed=1"
+				height="620"
+				style={{ border: 0 }}
+				title="Embedded post"
+			></iframe>
+		),
+		keywords: ['研究', '口頭発表']
+	},
+	{
 		title: 'KUT WINDBRASS 「オータムコンサート 2026」に出演しました',
 		date: new Date('2026-10-20T16:00:00'),
 		content: (<>
