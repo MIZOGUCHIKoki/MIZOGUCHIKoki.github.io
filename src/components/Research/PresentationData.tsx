@@ -3,7 +3,7 @@ import { PresentationDataItem } from './PaperType';
 export const PresentationData: PresentationDataItem[] = [
     {
         title: 'Use-case Evaluation for PUF-based Stateless Authentication and Key Exchange Protocol for IoT Devices',
-        presenter: 'Koki Mizoguchi (SOKENDAI), Hirokazu Hasegawa (NII) and Hiroki Takakura (NII)',
+        presenter: 'Koki Mizoguchi (SOKENDAI), Hirokazu Hasegawa (NII), Hiroki Takakura (NII)',
         conference: 'The 6th NII-KISTI International Joint Workshop',
         date: new Date('2026-11-18'),
         place: 'Jeju Island, Republic of Korea',
