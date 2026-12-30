@@ -43,6 +43,6 @@ export const PresentationData: PresentationDataItem[] = [
         endDate: new Date('2026-06-13'),
         place: '東京都千代田区 (国立情報学研究所)',
         tag: 'ポスター発表',
-        url: 'https://event.nii.ac.jp/event/15609/module/web_page/416350/0'
+        url: 'https://www.nii.ac.jp/event/upload/oh2026/E03.pdf'
     }
 ]
